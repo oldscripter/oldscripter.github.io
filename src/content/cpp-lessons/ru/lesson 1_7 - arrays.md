@@ -4,7 +4,7 @@ description: "Храните коллекции данных — инвента�
 pubDate: 2026-06-01
 tags: ["C++", "beginner", "arrays", "vectors", "collections"]
 lang: "ru"
-lessonNumber: 7
+lessonNumber: 107
 subcategory: "beginner"
 author: "Stanislav Talanov"
 ---

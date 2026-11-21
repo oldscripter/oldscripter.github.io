@@ -7,6 +7,7 @@ githubUrl: "https://github.com/oldscripter"
 demoUrl: "https://github.com/oldscripter"
 techStack: ["C++", "SDL3", "CMake"]
 tags: ["engine", "mars"]
+lang: "en"
 image:
   url: "/images/projects/mars/mars.png"
   alt: "Project cover"

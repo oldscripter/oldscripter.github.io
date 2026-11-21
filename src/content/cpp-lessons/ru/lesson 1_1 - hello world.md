@@ -4,7 +4,7 @@ description: "Установите компилятор, настройте ок
 pubDate: 2026-05-29
 tags: ["C++", "beginner", "setup", "hello-world"]
 lang: "ru"
-lessonNumber: 1
+lessonNumber: 101
 subcategory: "beginner"
 author: "Stanislav Talanov"
 ---

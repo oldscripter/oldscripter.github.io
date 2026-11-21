@@ -4,7 +4,7 @@ description: "Singleton, Factory, Observer, Component — проверенные
 pubDate: 2026-05-21
 tags: ["C++", "advanced", "design-patterns", "architecture", "game-engine"]
 lang: "ru"
-lessonNumber: 21
+lessonNumber: 304
 subcategory: "advanced"
 author: "Stanislav Talanov"
 ---

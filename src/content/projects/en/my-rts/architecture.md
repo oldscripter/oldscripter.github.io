@@ -5,6 +5,7 @@ pubDate: 2026-06-01
 projectName: "Last Argument"
 techStack: ["Unity", "DOTS", "ECS", "C#"]
 tags: ["architecture", "ecs", "optimization", "unity"]
+lang: "en"
 image:
   url: "/images/projects/my-rts/cover.jpg"
   alt: "Project cover"

@@ -4,7 +4,7 @@ description: "Организуйте код, избегайте повторен
 pubDate: 2026-06-01
 tags: ["C++", "beginner", "functions", "reusability", "modularity"]
 lang: "ru"
-lessonNumber: 8
+lessonNumber: 108
 subcategory: "beginner"
 author: "Stanislav Talanov"
 ---

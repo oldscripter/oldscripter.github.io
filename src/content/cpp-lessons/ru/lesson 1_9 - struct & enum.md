@@ -4,7 +4,7 @@ description: "Организуйте связанные данные и созд
 pubDate: 2026-06-01
 tags: ["C++", "beginner", "structs", "enums", "custom-types"]
 lang: "ru"
-lessonNumber: 9
+lessonNumber: 109
 subcategory: "beginner"
 author: "Stanislav Talanov"
 ---

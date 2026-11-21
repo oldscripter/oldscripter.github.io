@@ -4,7 +4,7 @@ description: "Управляйте памятью напрямую, создав
 pubDate: 2026-06-01
 tags: ["C++", "intermediate", "pointers", "dynamic-memory", "memory-management"]
 lang: "ru"
-lessonNumber: 11
+lessonNumber: 201
 subcategory: "intermediate"
 author: "Stanislav Talanov"
 ---

@@ -4,7 +4,7 @@ description: "Принимайте решения в коде — ветвлен
 pubDate: 2026-06-01
 tags: ["C++", "beginner", "control-flow", "if-else", "switch"]
 lang: "ru"
-lessonNumber: 5
+lessonNumber: 105
 subcategory: "beginner"
 author: "Stanislav Talanov"
 ---

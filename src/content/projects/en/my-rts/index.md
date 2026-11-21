@@ -7,6 +7,7 @@ githubUrl: "https://github.com/oldscripter/unity_ECS_example"
 demoUrl: "https://github.com/oldscripter/unity_ECS_example"
 techStack: ["Unreal", "C++", "Unity", "C#", "ECS", "DOTS", "Shader Graph"]
 tags: ["rts", "unreal", "unity", "gamedev"]
+lang: "en"
 image:
   url: "/images/projects/my-rts/cover.jpg"
   alt: "Project cover"

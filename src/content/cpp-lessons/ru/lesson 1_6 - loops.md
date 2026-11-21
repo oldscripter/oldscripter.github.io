@@ -4,7 +4,7 @@ description: "Эффективно повторяйте код — от игро
 pubDate: 2026-06-01
 tags: ["C++", "beginner", "loops", "iteration", "game-loop"]
 lang: "ru"
-lessonNumber: 6
+lessonNumber: 106
 subcategory: "beginner"
 author: "Stanislav Talanov"
 ---

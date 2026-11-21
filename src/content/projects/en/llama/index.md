@@ -6,6 +6,7 @@ projectName: "LLM Inference Engine"
 githubUrl: "https://github.com/oldscripter/llama-inference-harness"
 demoUrl: "https://github.com/oldscripter/llama-inference-harness"
 techStack: ["AI", "C++", "llama.cpp", "LLM", "GGML", "CUDA"]
+lang: "en"
 tags: ["AI", "C++", "llama.cpp", "LLM", "GGML", "CUDA"]
 image:
   url: "/images/projects/llama/index.jpg"

@@ -4,7 +4,7 @@ description: "Сделайте ваши программы интерактив�
 pubDate: 2026-06-01
 tags: ["C++", "beginner", "io", "cin", "cout"]
 lang: "ru"
-lessonNumber: 3
+lessonNumber: 103
 subcategory: "beginner"
 author: "Stanislav Talanov"
 ---

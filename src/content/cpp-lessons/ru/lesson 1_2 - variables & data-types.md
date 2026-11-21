@@ -4,7 +4,7 @@ description: "Храните числа, текст и логические зн
 pubDate: 2026-05-31
 tags: ["C++", "beginner", "variables", "data-types"]
 lang: "ru"
-lessonNumber: 2
+lessonNumber: 102
 subcategory: "beginner"
 author: "Stanislav Talanov"
 ---
