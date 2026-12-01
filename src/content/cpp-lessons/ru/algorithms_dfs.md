@@ -1,7 +1,7 @@
 ---
 title: "DFS"
 description: "Поиск в глубину"
-pubDate: 2026-06-27
+pubDate: 2026-11-27
 tags: ["C++", "algorithms", "dfs"]
 lang: "ru"
 lessonNumber: 3

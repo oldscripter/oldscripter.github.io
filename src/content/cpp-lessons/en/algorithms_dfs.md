@@ -1,7 +1,7 @@
 ---
 title: "DFS"
 description: "Depth-First Search"
-pubDate: 2026-06-27
+pubDate: 2026-11-27
 tags: ["C++", "algorithms", "dfs"]
 lang: "en"
 lessonNumber: 3
